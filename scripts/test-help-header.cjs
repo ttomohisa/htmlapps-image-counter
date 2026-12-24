@@ -118,7 +118,7 @@ test('background overflow lock is scoped to modal Help on both document roots', 
 });
 
 test('header language control stays available at narrow widths', () => {
-  assert.match(source, /<button id="langBtn" class="lang" type="button">/);
+  assert.match(source, /<button id="langBtn" class="lang" type="button" aria-label="英語に切り替え" title="英語に切り替え" data-bk-action="language">/);
   for (const [, selector, body] of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
     if (/(?:\.lang\b|#langBtn\b|\.head-actions\b)/.test(selector)) {
       assert.doesNotMatch(body, /(?:display:none|visibility:hidden|opacity:0)(?:;|$)/, selector);

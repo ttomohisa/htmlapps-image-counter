@@ -49,7 +49,7 @@ function setup() {
 
 test('language changes localize every static accessible label and tooltip in both directions',()=>{
   const f=setup();
-  const labels={'#helpBtn':['ヘルプ','Help'],'#fitBtn':['全体表示','Fit'],'#displayBtn':['表示設定','Display settings'],'#prevImage':['前の画像','Previous image'],'#nextImage':['次の画像','Next image'],'#cameraAddBtn':['カメラで画像を追加','Add image with camera'],'.mode-group':['カウントモード','Counting mode'],'#markerCat':['マーカーの種類','Marker type'],'#deleteMarker':['マーカーを削除','Delete marker'],'#memoClose':['閉じる','Close']};
+  const labels={'#helpBtn':['使い方と注意事項','How to use & notes'],'#fitBtn':['全体表示','Fit'],'#displayBtn':['表示設定','Display settings'],'#prevImage':['前の画像','Previous image'],'#nextImage':['次の画像','Next image'],'#cameraAddBtn':['カメラで画像を追加','Add image with camera'],'.mode-group':['カウントモード','Counting mode'],'#markerCat':['マーカーの種類','Marker type'],'#deleteMarker':['マーカーを削除','Delete marker'],'#memoClose':['閉じる','Close']};
   for(const [language,index] of [['en',1],['ja',0],['en',1]]){
     f.lang(language);
     for(const [selector,values] of Object.entries(labels))assert.equal(f.$(selector).getAttribute('aria-label'),values[index],selector);
