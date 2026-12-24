@@ -124,6 +124,23 @@ dialog{width:min(640px,calc(100% - 28px));max-height:min(860px,calc(100dvh - 28p
     @media (max-width: 680px), (pointer: coarse) {
       [data-bk-actions] { column-gap: 8px; }
     }
+    @media (max-width: 380px) {
+      header .brand-name {
+        display: block;
+        white-space: normal;
+        text-wrap: balance;
+        overflow-wrap: anywhere;
+        font-size: 14px;
+        line-height: 1.2;
+      }
+      header .brand-name > [data-i18n="appName"] {
+        display: inline-block;
+        max-width: 100%;
+        vertical-align: middle;
+        white-space: normal;
+        overflow: visible;
+      }
+    }
   </style>
 </head>
 <body>
@@ -183,7 +200,7 @@ dialog{width:min(640px,calc(100% - 28px));max-height:min(860px,calc(100dvh - 28p
 <div id="toast" class="toast"><span id="toastText"></span><button id="toastAction" type="button" hidden></button></div>
 <script>
 (()=>{'use strict';
-const APP_CONFIG={"$schema":"./schemas/app-config.schema.json","name":"Image Counter","nameJa":"画像カウンター","slug":"image-counter","version":"1.0.4","description":"Count objects in photos manually with point and rectangle markers, multi-image projects, local drafts, and offline export.","descriptionJa":"写真の中のものを点・矩形で手動カウントし、複数画像・途中保存・ローカル出力までブラウザー内で完結する画像カウンターです。","defaultLanguage":"auto","repository":{"owner":"ttomohisa","name":"htmlapps-image-counter"},"build":{"output":"dist/index.html","blockRuntimeNetwork":true,"selfExtract":{"enabled":true,"output":"dist/index.self-extract.html"},"sizeBudget":{"readableWarningMb":25,"selfExtractWarningMb":12}}},BUILD_MANIFEST={"schemaVersion":2,"builder":"single-html-app-template/1.0","generatedAtUtc":"2026-12-24T22:27:24.1698209Z","app":{"name":"Image Counter","slug":"image-counter","version":"1.0.4"},"dependencies":[]},ASSETS={"schemaVersion":2,"dependencies":{}};
+const APP_CONFIG={"$schema":"./schemas/app-config.schema.json","name":"Image Counter","nameJa":"画像カウンター","slug":"image-counter","version":"1.0.4","description":"Count objects in photos manually with point and rectangle markers, multi-image projects, local drafts, and offline export.","descriptionJa":"写真の中のものを点・矩形で手動カウントし、複数画像・途中保存・ローカル出力までブラウザー内で完結する画像カウンターです。","defaultLanguage":"auto","repository":{"owner":"ttomohisa","name":"htmlapps-image-counter"},"build":{"output":"dist/index.html","blockRuntimeNetwork":true,"selfExtract":{"enabled":true,"output":"dist/index.self-extract.html"},"sizeBudget":{"readableWarningMb":25,"selfExtractWarningMb":12}}},BUILD_MANIFEST={"schemaVersion":2,"builder":"single-html-app-template/1.0","generatedAtUtc":"2026-12-24T23:32:04.1341073Z","app":{"name":"Image Counter","slug":"image-counter","version":"1.0.4"},"dependencies":[]},ASSETS={"schemaVersion":2,"dependencies":{}};
 const assetByteCache=new Map(),blobUrls=new Set();
 function decodeBase64Bytes(base64){const clean=(base64||'').replace(/\s+/g,'');const out=new Uint8Array(Math.floor(clean.length*3/4));let offset=0;for(let i=0;i<clean.length;i+=32768){const binary=atob(clean.slice(i,i+32768));for(let j=0;j<binary.length;j++)out[offset++]=binary.charCodeAt(j)}return out.subarray(0,offset)}
 function getEmbeddedAsset(dependencyId,assetKey){const asset=ASSETS.dependencies?.[dependencyId]?.assets?.[assetKey];if(!asset)throw new Error(`Embedded asset not found: ${dependencyId}/${assetKey}`);return asset}
