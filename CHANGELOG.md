@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Place the version and app license in the desktop footer. Make version details, source and the license available offline in Help on phones and desktops.
+- Add a version-only copy action with a manual fallback when clipboard access is denied.
+- Include the viewer license in exported HTML, separately from the user’s content.
+
 - Standardize the equivalent English local-processing label without changing application behavior or existing responsive Help layout.
 
 ## 1.0.4 - 2026-10-21

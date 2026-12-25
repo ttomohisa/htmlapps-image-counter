@@ -8,7 +8,14 @@ const root = path.join(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 
 // Only the build timestamp is volatile. Runtime, config and assets must match.
+function normalizeAboutBuild(value) {
+  return value.replace(/ data-built="\d{4}-\d\d-\d\d \d\d:\d\d UTC" data-revision="(?:[a-f0-9]{40})?"/g, ' data-built="BUILD_TIME" data-revision=""')
+    .replace(/(https:\/\/github\.com\/ttomohisa\/htmlapps-image-counter)\/tree\/[0-9a-f]{40}(?=["<])/g, '$1')
+    .replace(/(<span data-bk-en>Built<\/span><\/dt><dd(?: id="builtAt")?>)\d{4}-\d\d-\d\d \d\d:\d\d UTC<\/dd>/g, '$1BUILD_TIME</dd>');
+}
+
 function normalizeBuildTimestamp(html) {
+  html = normalizeAboutBuild(html);
   const match = html.match(/,BUILD_MANIFEST=(\{[^\n]+?\}),ASSETS=/);
   assert.ok(match, 'generated build manifest must exist');
   const manifest = JSON.parse(match[1]);
