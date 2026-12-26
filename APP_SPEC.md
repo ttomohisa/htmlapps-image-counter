@@ -264,3 +264,7 @@ Compatibility exception: the former native resize handler could create an exact 
 - Test both languages with a keyboard, a narrow viewport and a clean offline browser. Verify the last line of the license is reachable, Escape closes Help and keyboard focus returns to the trigger.
 - Keep `src/app-info.json` aligned with `LICENSE`, the repository configuration and the actual distributed components. The builder reads these files locally through `scripts/expand-app-info.ps1`. Review the original attribution, license, notice, applicable source and distribution terms before changing a component or its recorded digest. Bundled text hashes use UTF-8 without BOM, trimmed and with LF line endings.
 - Keep the viewer license and credits in recipient HTML. Check the exported file in another offline browser context. Do not apply the software license to the user’s content.
+
+## v1.0.5 — Interaction requirements
+
+Show focus on display switches and name marker controls and the compact Add images action.
