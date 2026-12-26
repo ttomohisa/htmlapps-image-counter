@@ -251,3 +251,7 @@ CSV text that resembles a formula is prefixed with an apostrophe in both editor 
 ## Version and licensing
 
 In Help, open **About this app** for the version, UTC build time, full app license and source address. This works even in a saved HTML file with no connection. **Copy version info** copies only public build details. Input and filenames stay out of the clipboard. The exported HTML includes the license for the viewer code. The original rights holders retain their rights in the supplied content.
+
+## v1.0.5
+
+Show focus on display switches and name marker controls and the compact Add images action.

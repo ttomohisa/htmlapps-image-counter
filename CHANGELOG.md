@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 - 2026-12-26
+
+- Show focus on display switches and name marker controls and the compact Add images action.
+
 ## Unreleased
 
 - Place the version and app license in the desktop footer. Make version details, source and the license available offline in Help on phones and desktops.
