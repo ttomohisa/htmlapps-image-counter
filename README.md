@@ -255,3 +255,7 @@ In Help, open **About this app** for the version, UTC build time, full app licen
 ## v1.0.5
 
 Show focus on display switches and name marker controls and the compact Add images action.
+
+## v1.0.6
+
+Project controls now have distinct names for assistive technology. Assistive technology can announce status messages. Image thumbnails no longer repeat adjacent file names.

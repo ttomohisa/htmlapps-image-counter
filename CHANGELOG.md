@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.6 - 2026-12-27
+
+- Project controls now have distinct names for assistive technology. Assistive technology can announce status messages. Image thumbnails no longer repeat adjacent file names.
+
 ## 1.0.5 - 2026-12-26
 
 - Show focus on display switches and name marker controls and the compact Add images action.
