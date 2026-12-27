@@ -268,3 +268,7 @@ Compatibility exception: the former native resize handler could create an exact 
 ## v1.0.5 — Interaction requirements
 
 Show focus on display switches and name marker controls and the compact Add images action.
+
+## v1.0.6 — Interaction requirements
+
+Project controls now have distinct names for assistive technology. Assistive technology can announce status messages. Image thumbnails no longer repeat adjacent file names.
